@@ -10,3 +10,6 @@ I believe people play football (soccer) with friends all around the globe. I don
 
 We used just simple stopwatch to measure 7-minutes intervals. It was useful, but we invented a better solution. This App.
 By using it you can organise you football session, measure time and collect statistics. After a session will be completed, the statistics can be interesting to see.
+
+# Where I can download it?
+You will be able to download it when it will be production-ready. Currenty this is in active development and we are ready to get your proposals and ideas. How you play football with your friends? Which features can be useful for you?
